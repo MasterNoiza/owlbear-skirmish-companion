@@ -1,0 +1,375 @@
+.library fieldset {
+  border: 0;
+  min-width: 0;
+  padding: 0;
+}
+.library .form-actions {
+  justify-content: space-between;
+}
+.library .form-actions small {
+  font-size: 10px;
+}
+.library .lib-title {
+  margin: 14px 0 10px;
+}
+.library .lib-title small {
+  color: var(--accent);
+}
+.library h2 {
+  font: 600 30px/1.15 "Barlow Condensed";
+  margin: 4px 0;
+}
+.lib-actions,
+.lib-tools,
+.lib-head,
+.lib-place {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.lib-actions {
+  margin: 14px 0;
+  align-items: flex-end;
+}
+.lib-actions .picker {
+  flex: 1;
+  min-width: 130px;
+}
+.lib-files {
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+}
+.lib-empty {
+  text-align: center;
+  margin: 24px 0;
+  padding: 24px;
+  color: var(--dim);
+  border: 1px dashed var(--line);
+  border-radius: 8px;
+}
+.lib-note {
+  margin: 10px 0;
+  padding: 8px 10px;
+  border-left: 3px solid #536449;
+  color: #253f2e;
+  background: #dfe3d2;
+}
+.library .lib-entry {
+  width: 100%;
+  padding: 14px;
+  background: #fffaf0;
+  margin-top: 8px;
+  gap: 12px;
+  text-align: left;
+}
+.lib-entry span,
+.lib-head strong {
+  flex: 1;
+  min-width: 7ch;
+}
+.lib-entry span {
+  font: 600 21px "Barlow Condensed";
+}
+.lib-entry small {
+  font: 600 11px "IBM Plex Sans";
+  color: var(--dim);
+  margin-top: 4px;
+}
+.lib-settings {
+  border-top: 1px solid var(--line);
+  padding: 8px 0;
+}
+.lib-settings summary {
+  color: var(--accent);
+  cursor: pointer;
+  font-weight: 600;
+}
+.lib-settings .inputs {
+  margin: 8px 0;
+}
+.lib-summary {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #293a31;
+  color: var(--paper);
+  border-radius: 7px;
+  padding: 12px 0;
+  margin: 6px 0 12px;
+}
+.lib-summary div {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 0 15px;
+}
+.lib-summary div + div {
+  border-left: 1px solid #ffffff42;
+}
+.lib-summary small {
+  color: var(--gold);
+  font-size: 11px;
+}
+.lib-summary strong {
+  font: 600 25px "Barlow Condensed";
+  margin: 4px 0;
+}
+.lib-summary span {
+  font-size: 13px;
+}
+.lib-summary p {
+  grid-column: span 2;
+  margin: 8px 15px 0;
+}
+.lib-member {
+  background: #fffaf0;
+  border: 1px solid var(--line);
+  border-left: 4px solid #526850;
+  border-radius: 6px;
+  padding: 10px 12px;
+  margin: 9px 0;
+}
+.lib-head strong {
+  flex: 1;
+  min-width: 7ch;
+}
+.lib-entry span {
+  font: 600 21px "Barlow Condensed";
+}
+.lib-entry small {
+  font: 600 11px "IBM Plex Sans";
+  color: var(--dim);
+  margin-top: 4px;
+}
+.lib-settings {
+  border-top: 1px solid var(--line);
+  padding: 8px 0;
+}
+.lib-settings summary {
+  color: var(--accent);
+  cursor: pointer;
+  font-weight: 600;
+}
+.lib-settings .inputs {
+  margin: 8px 0;
+}
+.lib-summary {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #293a31;
+  color: var(--paper);
+  border-radius: 7px;
+  padding: 12px 0;
+  margin: 6px 0 12px;
+}
+.lib-summary div {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 0 15px;
+}
+.lib-summary div + div {
+  border-left: 1px solid #ffffff42;
+}
+.lib-summary small {
+  color: var(--gold);
+  font-size: 11px;
+}
+.lib-summary strong {
+  font: 600 25px "Barlow Condensed";
+  margin: 4px 0;
+}
+.lib-summary span {
+  font-size: 13px;
+}
+.lib-summary p {
+  grid-column: span 2;
+  margin: 8px 15px 0;
+}
+.lib-member {
+  background: #fffaf0;
+  border: 1px solid var(--line);
+  border-left: 4px solid #526850;
+  border-radius: 6px;
+  padding: 10px 12px;
+  margin: 9px 0;
+}
+.lib-member.reserve {
+  background: #e8e4d5;
+  border-left-color: #aba38c;
+}
+.lib-head strong {
+  font-size: 17px;
+}
+.lib-head b {
+  color: #364e3f;
+  font: 600 18px "Barlow Condensed";
+}
+.lib-head small {
+  color: var(--dim);
+  font-size: 11px;
+}
+.lib-gear {
+  margin: 5px 0 10px;
+  font-size: 13px;
+  color: #565849;
+}
+.lib-tools .all {
+  margin-right: auto;
+  cursor: pointer;
+}
+.lib-tools button {
+  padding: 4px 8px;
+}
+.lib-place {
+  margin-top: 7px;
+  justify-content: space-between;
+}
+.lib-place:empty {
+  display: none;
+}
+.lib-place button {
+  flex: 1;
+  color: #374d3c;
+  background: #e6ebdf;
+  border-color: #c8d3be;
+  font-size: 13px;
+}
+.lib-place small {
+  color: var(--dim);
+}
+.library .lib-member .warning {
+  font-size: 13px;
+}
+@media (max-width: 390px) {
+  .library .form-actions small {
+    display: none;
+  }
+  .library .lib-member {
+    padding: 9px;
+  }
+  .library .lib-tools {
+    gap: 4px;
+  }
+  .library .lib-tools button {
+    padding: 4px 6px;
+  }
+}
+
+.fireteams {
+  border-block: 1px solid var(--line);
+  padding: 10px 0;
+  margin: 14px 0;
+}
+.ft-title,
+.ft-title strong,
+.ft-meta,
+.ft-meta > div,
+.ft-pair {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.ft-title,
+.ft-meta {
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.ft-title strong {
+  color: var(--accent);
+  font: 600 21px "Barlow Condensed";
+}
+.ft-title button,
+.ft-meta button {
+  padding: 4px 8px;
+  font-size: 13px;
+}
+.ft-quota,
+.ft-choice p {
+  margin: 5px 0;
+  color: #585b48;
+  font-size: 13px;
+}
+.ft-row {
+  margin: 7px 0 0;
+  border-radius: 6px;
+  background: #e4e6d6;
+  padding: 7px 10px;
+  color: #304636;
+  font-size: 14px;
+}
+.ft-meta b {
+  flex: 1;
+  min-width: 100px;
+}
+.ft-meta button {
+  color: #344a39;
+  background: #f9f9ee;
+}
+.ft-pair {
+  margin: 5px 0;
+}
+.ft-pair span {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.ft-pair svg {
+  color: #646d53;
+  flex: none;
+}
+.ft-partner {
+  font-size: 13px;
+  padding: 6px 8px;
+  background: #e3e7d8;
+  color: #334733;
+  margin: 6px 0;
+  border-radius: 5px;
+  overflow-wrap: anywhere;
+}
+.ft-partner svg {
+  width: 15px;
+  height: 15px;
+  vertical-align: text-bottom;
+}
+.ft-choice {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+  padding: 12px;
+  background: #fffaf0;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  margin-block: 14px;
+}
+.ft-choice .picker {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+}
+.ft-choice p {
+  margin-top: 0;
+}
+.roster-limits {
+  margin: 8px 0;
+  font-size: 13px;
+}
+.roster-limits summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--accent);
+}
+.roster-limits > div {
+  padding: 5px 0;
+  display: flex;
+  gap: 8px;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+}
+.roster-limits b {
+  white-space: nowrap;
+}
+.roster-limits .outside {
+  color: #842e20;
+  font-weight: 600;
+}
