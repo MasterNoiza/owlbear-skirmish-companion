@@ -1,0 +1,16 @@
+{
+  "name": "Skirmish Companion",
+  "version": "0.5.0",
+  "manifest_version": 1,
+  "author": "MasterNoiza",
+  "description": "Warband rosters, unit cards, battle markers and a shared armoury for tabletop skirmishes.",
+  "icon": "/crest.svg",
+  "background_url": "/background.html",
+  "action": {
+    "title": "Skirmish Companion",
+    "icon": "/crest.svg",
+    "popover": "/index.html",
+    "height": 440,
+    "width": 340
+  }
+}
