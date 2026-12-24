@@ -1,0 +1,29 @@
+{
+  "name": "owlbear-skirmish-companion",
+  "private": true,
+  "version": "0.5.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host localhost --port 5173 --strictPort",
+    "build": "tsc --noEmit && vite build",
+    "test": "node --test tests/*.test.mjs",
+    "test:ui": "node tests/ui.mjs"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "dependencies": {
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "@fontsource/ibm-plex-sans": "^5.3.1",
+    "@owlbear-rodeo/sdk": "^3.1.0",
+    "idb-keyval": "6.2.2",
+    "jose": "6.3.1",
+    "lucide-preact": "^1.94.0",
+    "preact": "^10.29.8"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8"
+  }
+}
