@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "kind": "warband",
+  "id": "starter051-na",
+  "name": "The Brass Watch",
+  "list": "na",
+  "rosterDucats": 700,
+  "fieldStrength": 10,
+  "ducats": 700,
+  "glory": 0,
+  "campaign": false,
+  "members": [
+    {
+      "id": "starter051-na-1",
+      "template": "nal",
+      "name": "Leon",
+      "items": [
+        "na-013398c",
+        "na-b761efc",
+        "na-35c42e7",
+        "na-fd20d2f"
+      ],
+      "fielded": true
+    },
+    {
+      "id": "starter051-na-2",
+      "template": "nap",
+      "name": "Felix",
+      "items": [
+        "na-4559acb",
+        "na-c8da2e0"
+      ],
+      "fielded": true
+    },
+    {
+      "id": "starter051-na-3",
+      "template": "nac",
+      "name": "Marta",
+      "items": [
+        "na-8a4bbcd",
+        "na-93ae457"
+      ],
+      "fielded": true
+    },
+    {
+      "id": "starter051-na-4",
+      "template": "nae",
+      "name": "Orin",
+      "items": [
+        "na-941a6c9"
+      ],
+      "fielded": true
+    },
+    {
+      "id": "starter051-na-5",
+      "template": "nai",
+      "name": "Abel",
+      "items": [
+        "na-a32709f",
+        "na-fd20d2f"
+      ],
+      "fielded": true
+    },
+    {
+      "id": "starter051-na-6",
+      "template": "nat",
+      "name": "Iris",
+      "items": [
+        "na-d9178bd",
+        "na-b761efc"
+      ],
+      "fielded": true
+    },
+    {
+      "id": "starter051-na-7",
+      "template": "nay",
+      "name": "Beck",
+      "items": [
+        "na-158b41e",
+        "na-5abd1f8"
+      ],
+      "fielded": true
+    },
+    {
+      "id": "starter051-na-8",
+      "template": "nay",
+      "name": "Lee",
+      "items": [
+        "na-158b41e"
+      ],
+      "fielded": true
+    },
+    {
+      "id": "starter051-na-9",
+      "template": "nam",
+      "name": "Vera",
+      "items": [],
+      "fielded": true
+    }
+  ],
+  "fireteams": [
+    {
+      "first": "starter051-na-7",
+      "second": "starter051-na-8",
+      "source": "regular"
+    },
+    {
+      "first": "starter051-na-4",
+      "second": "starter051-na-6",
+      "source": "regular"
+    }
+  ]
+}
