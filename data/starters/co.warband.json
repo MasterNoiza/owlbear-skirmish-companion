@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "warband",
-  "id": "starter051-co",
+  "id": "cf611fcc-253b-4ec3-ac00-3733df36966e",
   "name": "The Ember Pact",
   "list": "co",
   "rosterDucats": 700,
@@ -11,7 +11,7 @@
   "campaign": false,
   "members": [
     {
-      "id": "starter051-co-1",
+      "id": "1e7078e5-cf6d-4d01-acef-165c026f5d48",
       "template": "copr",
       "name": "Orias",
       "items": [
@@ -23,7 +23,7 @@
       "fielded": true
     },
     {
-      "id": "starter051-co-2",
+      "id": "216dfd39-a376-4260-9849-cf2e0e9d0a47",
       "template": "coso",
       "name": "Silex",
       "items": [
@@ -35,7 +35,7 @@
       "fielded": true
     },
     {
-      "id": "starter051-co-3",
+      "id": "2a763fb8-65f1-4d2e-bec3-c67a557bb39c",
       "template": "cohk",
       "name": "Vhal",
       "items": [
@@ -45,14 +45,14 @@
       "fielded": true
     },
     {
-      "id": "starter051-co-4",
+      "id": "6c36f69d-1917-4327-8ad8-fb283f09e2ea",
       "template": "cohu",
       "name": "Neris",
       "items": [],
       "fielded": true
     },
     {
-      "id": "starter051-co-5",
+      "id": "f3274618-c9c5-4b31-a2e3-079a11e57bcc",
       "template": "coy",
       "name": "Thorn",
       "items": [
@@ -62,7 +62,7 @@
       "fielded": true
     },
     {
-      "id": "starter051-co-6",
+      "id": "8b56309b-223f-43ce-983d-b436e9783049",
       "template": "coy",
       "name": "Briar",
       "items": [
@@ -72,7 +72,7 @@
       "fielded": true
     },
     {
-      "id": "starter051-co-7",
+      "id": "1960e756-bbed-4963-9718-fce261a89d05",
       "template": "cow",
       "name": "Wick",
       "items": [
@@ -81,7 +81,7 @@
       "fielded": true
     },
     {
-      "id": "starter051-co-8",
+      "id": "4752331a-52c0-4ad5-9b6b-2f3c897d63ec",
       "template": "cow",
       "name": "Coal",
       "items": [

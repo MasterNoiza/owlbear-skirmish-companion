@@ -15,3 +15,7 @@ Build a lightweight, bespoke Owlbear Rodeo extension for administering tabletop 
 - Make reasonable reversible implementation choices. Ask about material UX or architecture conflicts, irreversible migrations, external deployment or handling real credentials rather than silently deciding them.
 - Validate the requested behavior with focused tests and a build. Local disposable fixtures may be used freely. Report actual verification results, known limitations and any required manual Owlbear tests. Do not claim live multiplayer verification from mocks.
 - Implement only the requested milestone. At completion update the README and any affected project requirements; do not start a later milestone or publish/push unless requested.
+
+## Release storage
+
+For each new version, the owner requests a public GitHub backup. Commit and push the current extension source, build, release ZIP, starter warband JSONs and versioned Armoury JSONs to this repository. Keep the catalogues separate from the application bundle. Update the download links, verify the remote commit and report any failure. Preserve previous releases. Do not include personal scene exports, secrets or local dependencies.

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "warband",
-  "id": "starter051-hl",
+  "id": "69ad5db7-6df9-4cb2-ba73-940572ded7b1",
   "name": "The Hollow Choir",
   "list": "hl",
   "rosterDucats": 700,
@@ -11,7 +11,7 @@
   "campaign": false,
   "members": [
     {
-      "id": "starter051-hl-1",
+      "id": "c2a35601-0ca5-469c-aebe-d8275459ed20",
       "template": "priest",
       "name": "Vesper",
       "items": [
@@ -22,7 +22,7 @@
       "fielded": true
     },
     {
-      "id": "starter051-hl-2",
+      "id": "dbd8aa00-e013-423d-bb8e-ec4de5fa537f",
       "template": "commando",
       "name": "Shade",
       "items": [
@@ -32,7 +32,7 @@
       "fielded": true
     },
     {
-      "id": "starter051-hl-3",
+      "id": "6e01705f-0b62-4e04-96ee-857124276c15",
       "template": "chorister",
       "name": "Cantor",
       "items": [
@@ -43,7 +43,7 @@
       "fielded": true
     },
     {
-      "id": "starter051-hl-4",
+      "id": "fd444fdb-e486-47f9-9400-f529229f8a64",
       "template": "anointed",
       "name": "Ash",
       "items": [
@@ -54,14 +54,14 @@
       "fielded": true
     },
     {
-      "id": "starter051-hl-5",
+      "id": "fa965477-4a7c-43c3-a7b1-e2023c78a1d9",
       "template": "witch",
       "name": "Cinder",
       "items": [],
       "fielded": true
     },
     {
-      "id": "starter051-hl-6",
+      "id": "5dab1f1d-cb0e-411b-897e-44f3ea981008",
       "template": "trooper",
       "name": "Flint",
       "items": [
@@ -71,7 +71,7 @@
       "fielded": true
     },
     {
-      "id": "starter051-hl-7",
+      "id": "2eb7434b-8da9-4ed9-bcdb-1ca3f4168d96",
       "template": "trooper",
       "name": "Slate",
       "items": [
@@ -81,7 +81,7 @@
       "fielded": true
     },
     {
-      "id": "starter051-hl-8",
+      "id": "fe14ccb7-28f6-454e-976b-cfd9eac496af",
       "template": "wretched",
       "name": "Wisp",
       "items": [

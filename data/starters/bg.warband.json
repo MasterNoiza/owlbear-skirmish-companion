@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "warband",
-  "id": "starter051-bg",
+  "id": "000dabab-7111-4e55-b077-ee08732fdbb1",
   "name": "The Bitter Harvest",
   "list": "bg",
   "rosterDucats": 700,
@@ -11,7 +11,7 @@
   "campaign": false,
   "members": [
     {
-      "id": "starter051-bg-1",
+      "id": "cfa1b473-fc11-4931-a1c8-9c0243bba290",
       "template": "bglo",
       "name": "Morbus",
       "items": [
@@ -21,18 +21,18 @@
       "fielded": true
     },
     {
-      "id": "starter051-bg-2",
+      "id": "d5b815f3-c28d-4864-ac11-6c5b5301d109",
       "template": "bgk",
       "name": "Rust",
       "items": [
-        "bg-25a4a9",
+        "bg-25a4349",
         "bg-93a802f",
         "bg-35c42e7"
       ],
       "fielded": true
     },
     {
-      "id": "starter051-bg-3",
+      "id": "59615cab-1235-419c-98a0-1bee148608a2",
       "template": "bgk",
       "name": "Verdigris",
       "items": [
@@ -43,7 +43,7 @@
       "fielded": true
     },
     {
-      "id": "starter051-bg-4",
+      "id": "5aeb1597-99a9-4b3b-9828-12b2360f07c9",
       "template": "bgg",
       "name": "Sickle",
       "items": [
@@ -53,21 +53,21 @@
       "fielded": true
     },
     {
-      "id": "starter051-bg-5",
+      "id": "3e3da984-bc1f-4c6f-a40b-16880c006eac",
       "template": "bgam",
       "name": "Mire",
       "items": [],
       "fielded": true
     },
     {
-      "id": "starter051-bg-6",
+      "id": "7e1ded4c-ba21-45b2-823e-238d87e32c78",
       "template": "bgd",
       "name": "Brine",
       "items": [],
       "fielded": true
     },
     {
-      "id": "starter051-bg-7",
+      "id": "2e4e7ebb-cdbb-4def-a54d-799381651585",
       "template": "bgt",
       "name": "Husk",
       "items": [
@@ -76,7 +76,7 @@
       "fielded": true
     },
     {
-      "id": "starter051-bg-8",
+      "id": "67a0f8df-255f-47d6-8565-91e7cd58e466",
       "template": "bgt",
       "name": "Mold",
       "items": [

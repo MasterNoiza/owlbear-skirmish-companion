@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "warband",
-  "id": "starter051-is",
+  "id": "e674c100-9eb2-4740-a0eb-5a6d3b61e8e3",
   "name": "The Saffron Gate",
   "list": "is",
   "rosterDucats": 700,
@@ -11,7 +11,7 @@
   "campaign": false,
   "members": [
     {
-      "id": "starter051-is-1",
+      "id": "b7b1f51d-8f9f-41e4-b51f-09ec0df530e2",
       "template": "isy",
       "name": "Cem",
       "items": [
@@ -23,7 +23,7 @@
       "fielded": true
     },
     {
-      "id": "starter051-is-2",
+      "id": "3eb8944f-8348-429e-bf62-41f349c0d977",
       "template": "isa",
       "name": "Narin",
       "items": [
@@ -35,7 +35,7 @@
       "fielded": true
     },
     {
-      "id": "starter051-is-3",
+      "id": "daa74a30-d933-4e3f-a9cf-894d6d26b6df",
       "template": "isj",
       "name": "Orhan",
       "items": [
@@ -45,7 +45,7 @@
       "fielded": true
     },
     {
-      "id": "starter051-is-4",
+      "id": "5e60e1b9-c008-46f1-832b-99a73ee77bcb",
       "template": "isj",
       "name": "Murat",
       "items": [
@@ -55,7 +55,7 @@
       "fielded": true
     },
     {
-      "id": "starter051-is-5",
+      "id": "e164cda1-1261-4a1f-a279-872a5531dd89",
       "template": "isl",
       "name": "Ember",
       "items": [
@@ -64,7 +64,7 @@
       "fielded": true
     },
     {
-      "id": "starter051-is-6",
+      "id": "a62d3454-55c5-45a5-a49e-e3163fc2373a",
       "template": "issapper",
       "name": "Yusuf",
       "items": [
@@ -74,7 +74,7 @@
       "fielded": true
     },
     {
-      "id": "starter051-is-7",
+      "id": "a72e211e-c33a-4ea7-8e90-0d8206b5099b",
       "template": "isz",
       "name": "Selim",
       "items": [
@@ -86,7 +86,7 @@
       "fielded": true
     },
     {
-      "id": "starter051-is-8",
+      "id": "3f6d3326-fe03-422c-9eb9-7f76fbb1e4fb",
       "template": "isz",
       "name": "Eren",
       "items": [
@@ -98,7 +98,7 @@
       "fielded": true
     },
     {
-      "id": "starter051-is-9",
+      "id": "d79688d3-3b61-447e-9f02-a8f035449347",
       "template": "isz",
       "name": "Defne",
       "items": [

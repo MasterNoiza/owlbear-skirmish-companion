@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "warband",
-  "id": "starter051-na",
+  "id": "d6e2789e-27c2-480a-a182-efd43bd5c2bb",
   "name": "The Brass Watch",
   "list": "na",
   "rosterDucats": 700,
@@ -11,7 +11,7 @@
   "campaign": false,
   "members": [
     {
-      "id": "starter051-na-1",
+      "id": "ecd918db-8db3-40a1-945e-493de1d01fef",
       "template": "nal",
       "name": "Leon",
       "items": [
@@ -23,7 +23,7 @@
       "fielded": true
     },
     {
-      "id": "starter051-na-2",
+      "id": "e4f3f434-6b9e-4781-9cf0-8cc1130613af",
       "template": "nap",
       "name": "Felix",
       "items": [
@@ -33,7 +33,7 @@
       "fielded": true
     },
     {
-      "id": "starter051-na-3",
+      "id": "b089e7a0-52da-4e55-832f-ec16ef459880",
       "template": "nac",
       "name": "Marta",
       "items": [
@@ -43,7 +43,7 @@
       "fielded": true
     },
     {
-      "id": "starter051-na-4",
+      "id": "9c86d44b-263a-4e64-a491-a6946dd8da7c",
       "template": "nae",
       "name": "Orin",
       "items": [
@@ -52,7 +52,7 @@
       "fielded": true
     },
     {
-      "id": "starter051-na-5",
+      "id": "2a29b9fc-7cbc-475a-9663-9a19edd0f1e5",
       "template": "nai",
       "name": "Abel",
       "items": [
@@ -62,7 +62,7 @@
       "fielded": true
     },
     {
-      "id": "starter051-na-6",
+      "id": "1793e80a-e4b0-4aaa-ad87-f6e983aa17b1",
       "template": "nat",
       "name": "Iris",
       "items": [
@@ -72,7 +72,7 @@
       "fielded": true
     },
     {
-      "id": "starter051-na-7",
+      "id": "ef1d051d-cce8-4b3e-9aaf-52515b77b200",
       "template": "nay",
       "name": "Beck",
       "items": [
@@ -82,7 +82,7 @@
       "fielded": true
     },
     {
-      "id": "starter051-na-8",
+      "id": "423bd7fd-8ccd-44ba-aaa8-59fa1fabf03a",
       "template": "nay",
       "name": "Lee",
       "items": [
@@ -91,7 +91,7 @@
       "fielded": true
     },
     {
-      "id": "starter051-na-9",
+      "id": "5c99d70d-6572-4cdc-89ba-9fc51d4a8f02",
       "template": "nam",
       "name": "Vera",
       "items": [],
@@ -100,13 +100,13 @@
   ],
   "fireteams": [
     {
-      "first": "starter051-na-7",
-      "second": "starter051-na-8",
+      "first": "ef1d051d-cce8-4b3e-9aaf-52515b77b200",
+      "second": "423bd7fd-8ccd-44ba-aaa8-59fa1fabf03a",
       "source": "regular"
     },
     {
-      "first": "starter051-na-4",
-      "second": "starter051-na-6",
+      "first": "9c86d44b-263a-4e64-a491-a6946dd8da7c",
+      "second": "1793e80a-e4b0-4aaa-ad87-f6e983aa17b1",
       "source": "regular"
     }
   ]
