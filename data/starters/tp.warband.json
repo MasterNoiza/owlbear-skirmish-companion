@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "kind": "warband",
+  "id": "starter051-tp",
+  "name": "The Bell Road",
+  "list": "tp",
+  "rosterDucats": 700,
+  "fieldStrength": 10,
+  "ducats": 700,
+  "glory": 0,
+  "campaign": false,
+  "members": [
+    {
+      "id": "starter051-tp-1",
+      "template": "prophet",
+      "name": "Lucan",
+      "items": [
+        "tp-pistol",
+        "tp-sword-axe",
+        "tp-reinforced-armour",
+        "tp-iron-capirote"
+      ],
+      "fielded": true
+    },
+    {
+      "id": "starter051-tp-2",
+      "template": "castigator",
+      "name": "Tomas",
+      "items": [
+        "tp-flail-scourge",
+        "tp-pistol",
+        "tp-standard-armour"
+      ],
+      "fielded": true
+    },
+    {
+      "id": "starter051-tp-3",
+      "template": "communicant",
+      "name": "Gideon",
+      "items": [
+        "tp-great-hammer-maul"
+      ],
+      "fielded": true
+    },
+    {
+      "id": "starter051-tp-4",
+      "template": "nun",
+      "name": "Agnes",
+      "items": [
+        "tp-pistol",
+        "tp-sword-axe",
+        "tp-warcross",
+        "tp-mountaineer-kit"
+      ],
+      "fielded": true
+    },
+    {
+      "id": "starter051-tp-5",
+      "template": "nun",
+      "name": "Clara",
+      "items": [
+        "tp-pistol",
+        "tp-sword-axe",
+        "tp-warcross"
+      ],
+      "fielded": true
+    },
+    {
+      "id": "starter051-tp-6",
+      "template": "pilgrim",
+      "name": "Jacob",
+      "items": [
+        "tp-bolt-action-rifle",
+        "tp-bayonet",
+        "tp-standard-armour"
+      ],
+      "fielded": true
+    },
+    {
+      "id": "starter051-tp-7",
+      "template": "pilgrim",
+      "name": "Peter",
+      "items": [
+        "tp-shotgun",
+        "tp-bayonet",
+        "tp-standard-armour"
+      ],
+      "fielded": true
+    },
+    {
+      "id": "starter051-tp-8",
+      "template": "pilgrim",
+      "name": "Alda",
+      "items": [
+        "tp-bolt-action-rifle",
+        "tp-bayonet",
+        "tp-trench-club"
+      ],
+      "fielded": true
+    },
+    {
+      "id": "starter051-tp-9",
+      "template": "prisoner",
+      "name": "Rook",
+      "items": [
+        "device",
+        "minen"
+      ],
+      "fielded": true
+    }
+  ]
+}
