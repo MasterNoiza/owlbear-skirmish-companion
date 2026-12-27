@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "kind": "warband",
+  "id": "starter051-hl",
+  "name": "The Hollow Choir",
+  "list": "hl",
+  "rosterDucats": 700,
+  "fieldStrength": 10,
+  "ducats": 700,
+  "glory": 0,
+  "campaign": false,
+  "members": [
+    {
+      "id": "starter051-hl-1",
+      "template": "priest",
+      "name": "Vesper",
+      "items": [
+        "hl-pistol",
+        "hl-sword-axe",
+        "hl-reinforced-armour"
+      ],
+      "fielded": true
+    },
+    {
+      "id": "starter051-hl-2",
+      "template": "commando",
+      "name": "Shade",
+      "items": [
+        "hl-silenced-pistol",
+        "hl-gas-grenades"
+      ],
+      "fielded": true
+    },
+    {
+      "id": "starter051-hl-3",
+      "template": "chorister",
+      "name": "Cantor",
+      "items": [
+        "hl-shotgun",
+        "hl-trench-club",
+        "hl-standard-armour"
+      ],
+      "fielded": true
+    },
+    {
+      "id": "starter051-hl-4",
+      "template": "anointed",
+      "name": "Ash",
+      "items": [
+        "hl-machine-gun",
+        "hl-combat-helmet",
+        "hl-trench-club"
+      ],
+      "fielded": true
+    },
+    {
+      "id": "starter051-hl-5",
+      "template": "witch",
+      "name": "Cinder",
+      "items": [],
+      "fielded": true
+    },
+    {
+      "id": "starter051-hl-6",
+      "template": "trooper",
+      "name": "Flint",
+      "items": [
+        "hl-bolt-action-rifle",
+        "hl-bayonet"
+      ],
+      "fielded": true
+    },
+    {
+      "id": "starter051-hl-7",
+      "template": "trooper",
+      "name": "Slate",
+      "items": [
+        "hl-bolt-action-rifle",
+        "hl-bayonet"
+      ],
+      "fielded": true
+    },
+    {
+      "id": "starter051-hl-8",
+      "template": "wretched",
+      "name": "Wisp",
+      "items": [
+        "hl-bolt-action-rifle"
+      ],
+      "fielded": true
+    }
+  ]
+}
