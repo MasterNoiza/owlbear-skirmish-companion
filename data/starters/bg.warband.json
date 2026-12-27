@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "kind": "warband",
+  "id": "starter051-bg",
+  "name": "The Bitter Harvest",
+  "list": "bg",
+  "rosterDucats": 700,
+  "fieldStrength": 10,
+  "ducats": 700,
+  "glory": 0,
+  "campaign": false,
+  "members": [
+    {
+      "id": "starter051-bg-1",
+      "template": "bglo",
+      "name": "Morbus",
+      "items": [
+        "bg-39d5ca7",
+        "bg-35c42e7"
+      ],
+      "fielded": true
+    },
+    {
+      "id": "starter051-bg-2",
+      "template": "bgk",
+      "name": "Rust",
+      "items": [
+        "bg-25a4a9",
+        "bg-93a802f",
+        "bg-35c42e7"
+      ],
+      "fielded": true
+    },
+    {
+      "id": "starter051-bg-3",
+      "template": "bgk",
+      "name": "Verdigris",
+      "items": [
+        "bg-9ad2d1c",
+        "bg-93a802f",
+        "bg-35c42e7"
+      ],
+      "fielded": true
+    },
+    {
+      "id": "starter051-bg-4",
+      "template": "bgg",
+      "name": "Sickle",
+      "items": [
+        "bg-013398c",
+        "bg-495db2a"
+      ],
+      "fielded": true
+    },
+    {
+      "id": "starter051-bg-5",
+      "template": "bgam",
+      "name": "Mire",
+      "items": [],
+      "fielded": true
+    },
+    {
+      "id": "starter051-bg-6",
+      "template": "bgd",
+      "name": "Brine",
+      "items": [],
+      "fielded": true
+    },
+    {
+      "id": "starter051-bg-7",
+      "template": "bgt",
+      "name": "Husk",
+      "items": [
+        "bg-5dc58b7"
+      ],
+      "fielded": true
+    },
+    {
+      "id": "starter051-bg-8",
+      "template": "bgt",
+      "name": "Mold",
+      "items": [
+        "bg-5dc58b7"
+      ],
+      "fielded": true
+    }
+  ]
+}
