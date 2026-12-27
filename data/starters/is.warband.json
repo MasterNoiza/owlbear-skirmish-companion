@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "kind": "warband",
+  "id": "starter051-is",
+  "name": "The Saffron Gate",
+  "list": "is",
+  "rosterDucats": 700,
+  "fieldStrength": 10,
+  "ducats": 700,
+  "glory": 0,
+  "campaign": false,
+  "members": [
+    {
+      "id": "starter051-is-1",
+      "template": "isy",
+      "name": "Cem",
+      "items": [
+        "is-013398c",
+        "is-b761efc",
+        "is-35c42e7",
+        "is-fd20d2f"
+      ],
+      "fielded": true
+    },
+    {
+      "id": "starter051-is-2",
+      "template": "isa",
+      "name": "Narin",
+      "items": [
+        "is-e92789b",
+        "is-b761efc",
+        "is-35c42e7",
+        "is-acdf183"
+      ],
+      "fielded": true
+    },
+    {
+      "id": "starter051-is-3",
+      "template": "isj",
+      "name": "Orhan",
+      "items": [
+        "is-9fcf2a4",
+        "is-fd20d2f"
+      ],
+      "fielded": true
+    },
+    {
+      "id": "starter051-is-4",
+      "template": "isj",
+      "name": "Murat",
+      "items": [
+        "is-5165570",
+        "is-8a4bbcd"
+      ],
+      "fielded": true
+    },
+    {
+      "id": "starter051-is-5",
+      "template": "isl",
+      "name": "Ember",
+      "items": [
+        "is-94eb67e"
+      ],
+      "fielded": true
+    },
+    {
+      "id": "starter051-is-6",
+      "template": "issapper",
+      "name": "Yusuf",
+      "items": [
+        "is-941a6c9",
+        "is-35c42e7"
+      ],
+      "fielded": true
+    },
+    {
+      "id": "starter051-is-7",
+      "template": "isz",
+      "name": "Selim",
+      "items": [
+        "is-e92789b",
+        "is-b761efc",
+        "is-35c42e7",
+        "is-1c90dd6"
+      ],
+      "fielded": true
+    },
+    {
+      "id": "starter051-is-8",
+      "template": "isz",
+      "name": "Eren",
+      "items": [
+        "is-e92789b",
+        "is-b761efc",
+        "is-35c42e7",
+        "is-1c90dd6"
+      ],
+      "fielded": true
+    },
+    {
+      "id": "starter051-is-9",
+      "template": "isz",
+      "name": "Defne",
+      "items": [
+        "is-e92789b",
+        "is-b761efc",
+        "is-35c42e7",
+        "is-1c90dd6"
+      ],
+      "fielded": true
+    }
+  ]
+}
