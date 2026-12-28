@@ -1,6 +1,13 @@
 # owlbear-skirmish-companion
 Lightweight skirmish battle management extension for Owlbear Rodeo.
 
+## Version 0.6.2
+
+- [Extension mit Build, Quellcode und Beispielen](https://raw.githubusercontent.com/MasterNoiza/owlbear-skirmish-companion/main/releases/0.6.2/skirmish-companion-0.6.2.zip)
+- [Terrain Library mit sechs Beispielen](https://raw.githubusercontent.com/MasterNoiza/owlbear-skirmish-companion/main/data/terrain/Terrain-Examples-0.6.2.json)
+- [Installation, Terrain und Testablauf](skirmish-companion-0.6.2/README.md)
+- [Armoury 0.3.6](data/armoury/0.3.6) und [Starter-Warbands](data/starters) bleiben gültig.
+
 ## Version 0.5.2
 
 - [Extension mit Build und Quellcode](https://raw.githubusercontent.com/MasterNoiza/owlbear-skirmish-companion/main/releases/0.5.2/skirmish-companion-0.5.2.zip)

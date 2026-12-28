@@ -1,0 +1,190 @@
+{
+  "version": 1,
+  "profiles": [
+    {
+      "name": "Straight trench",
+      "id": "straight-trench",
+      "category": "Trenches",
+      "length": 6,
+      "width": 2,
+      "traits": [
+        "Cover",
+        "Walkable"
+      ],
+      "system": "Trench",
+      "part": "Segment",
+      "notes": "",
+      "points": [
+        {
+          "name": "Trench floor",
+          "value": -1,
+          "min": -2,
+          "max": -0.25,
+          "editable": true,
+          "letter": "A"
+        },
+        {
+          "name": "Parapet",
+          "value": 0.5,
+          "min": 0,
+          "max": 1,
+          "editable": true,
+          "letter": "B"
+        }
+      ]
+    },
+    {
+      "name": "Trench exit",
+      "id": "trench-exit",
+      "category": "Trenches",
+      "length": 2,
+      "width": 2,
+      "traits": [
+        "Walkable"
+      ],
+      "system": "Trench",
+      "part": "Exit",
+      "notes": "",
+      "points": [
+        {
+          "name": "Trench floor",
+          "value": -1,
+          "min": -2,
+          "max": -0.25,
+          "editable": true,
+          "letter": "A"
+        }
+      ]
+    },
+    {
+      "name": "Trench end",
+      "id": "trench-end",
+      "category": "Trenches",
+      "length": 2,
+      "width": 2,
+      "traits": [
+        "Cover"
+      ],
+      "system": "Trench",
+      "part": "End cap",
+      "notes": "",
+      "points": [
+        {
+          "name": "Trench floor",
+          "value": -1,
+          "min": -2,
+          "max": -0.25,
+          "editable": true,
+          "letter": "A"
+        }
+      ]
+    },
+    {
+      "name": "Ruined chapel",
+      "id": "ruined-chapel",
+      "category": "Ruined Buildings",
+      "length": 6,
+      "width": 4,
+      "traits": [
+        "Cover",
+        "Climbable",
+        "Difficult"
+      ],
+      "system": "",
+      "part": "Standalone",
+      "notes": "",
+      "points": [
+        {
+          "name": "Main wall",
+          "value": 3,
+          "min": 1,
+          "max": 5,
+          "editable": true,
+          "letter": "A"
+        },
+        {
+          "name": "Broken wall",
+          "value": 1.25,
+          "min": 0,
+          "max": 3,
+          "editable": true,
+          "letter": "B"
+        },
+        {
+          "name": "Window sill",
+          "value": 0.75,
+          "min": 0,
+          "max": 2,
+          "editable": true,
+          "letter": "C"
+        },
+        {
+          "name": "Door width",
+          "value": 1.5,
+          "editable": false,
+          "letter": "D"
+        }
+      ]
+    },
+    {
+      "name": "Concrete wall",
+      "id": "concrete-wall",
+      "category": "Linear Terrain",
+      "length": 4,
+      "width": 0.5,
+      "traits": [
+        "Cover",
+        "Climbable"
+      ],
+      "system": "",
+      "part": "Standalone",
+      "notes": "",
+      "points": [
+        {
+          "name": "Wall height",
+          "value": 1.5,
+          "min": 0.5,
+          "max": 3,
+          "editable": true,
+          "letter": "A"
+        }
+      ]
+    },
+    {
+      "name": "Pillbox",
+      "id": "pillbox",
+      "category": "Fortifications",
+      "length": 4,
+      "width": 4,
+      "traits": [
+        "Cover",
+        "Blocks line of sight"
+      ],
+      "system": "",
+      "part": "Standalone",
+      "notes": "",
+      "points": [
+        {
+          "name": "Roof",
+          "value": 2.5,
+          "min": 2,
+          "max": 4,
+          "editable": true,
+          "letter": "A"
+        },
+        {
+          "name": "Firing slit",
+          "value": 1.25,
+          "editable": false,
+          "letter": "B"
+        },
+        {
+          "name": "Door width",
+          "value": 1,
+          "editable": false,
+          "letter": "C"
+        }
+      ]
+    }
+  ]
+}
