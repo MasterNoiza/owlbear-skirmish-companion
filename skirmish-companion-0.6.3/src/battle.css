@@ -1,0 +1,401 @@
+.battle .paper {
+  padding-top: 14px;
+}
+.battle .battle-line,
+.battle-model,
+.battle-progress,
+.battle-actions,
+.battle-budget label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: space-between;
+}
+.battle-line h2,
+.battle-line h3 {
+  margin: 0 auto 0 0;
+}
+.battle .battle-line h2 {
+  margin-right: auto;
+}
+.battle h2 {
+  font: 600 26px/1.1 "Barlow Condensed";
+  margin: 10px 0;
+}
+.battle label {
+  display: block;
+}
+.battle .picker {
+  display: block;
+  min-width: 0;
+  margin: 6px 0;
+}
+.battle .picker > span,
+.battle-budget p,
+.battle-model > span:last-child,
+.battle-model > div > span,
+.battle-model > span > span {
+  font-size: 12px;
+  color: var(--dim);
+  display: block;
+}
+.battle .battle-line label {
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+.battle .battle-budget {
+  border-block: 1px solid var(--line);
+  padding: 10px 0;
+}
+.battle .battle-budget label {
+  margin-top: 5px;
+}
+.battle .battle-budget input {
+  width: 45%;
+}
+.battle .battle-model {
+  padding: 9px 0;
+  border-bottom: 1px solid var(--line);
+  min-height: var(--hit);
+}
+.battle label.battle-model {
+  display: flex;
+  cursor: pointer;
+}
+.battle-model > span:nth-child(2) {
+  flex: 1;
+}
+.battle-model > span:last-child {
+  max-width: 35%;
+  text-align: right;
+}
+.battle input[type="checkbox"] {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+  accent-color: var(--accent);
+}
+.battle .battle-cost,
+.battle-state {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+}
+.battle-cost {
+  background: #293a31;
+  color: var(--paper);
+  font-weight: 600;
+  justify-content: space-between;
+  padding: 8px 10px;
+  border-radius: 5px;
+  margin: 6px 0;
+}
+.battle-state {
+  font-size: 12px;
+  margin-top: 3px;
+}
+.battle-state span {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+.battle-state svg {
+  width: 14px;
+  height: 14px;
+}
+.battle-state span:nth-child(2) {
+  color: #963429;
+}
+.battle-state span:nth-child(3) {
+  color: #85590d;
+}
+.battle-state b,
+.battle-state span:nth-child(4) {
+  color: #276254;
+}
+.battle-phases,
+.battle-sides {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4px;
+  margin: 5px 0;
+}
+.battle .battle-phases button {
+  padding: 3px;
+  font-size: 13px;
+  opacity: 1;
+}
+.battle-phases [aria-pressed="true"] {
+  background: var(--accent);
+  color: white;
+}
+.battle .battle-sides {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.battle-sides select {
+  width: 100%;
+  text-overflow: ellipsis;
+}
+.battle-band {
+  margin: 16px 0 8px;
+  padding: 12px;
+  background: #fffaf0;
+  border-radius: 7px;
+  border: 1px solid var(--line);
+  border-top: 3px solid #968e76;
+}
+.battle-band.current {
+  border-top-color: var(--accent);
+}
+.battle-band small {
+  color: var(--accent);
+}
+.battle-band .battle-line h2 {
+  font-size: 23px;
+  margin: 3px 0;
+}
+.battle-progress {
+  font-size: 12px;
+  padding: 5px 0;
+  border-bottom: 1px solid var(--line);
+}
+.battle-actions {
+  margin-top: 10px;
+}
+.battle .battle-band .battle-cost {
+  font-size: 13px;
+}
+.battle .battle-model button {
+  min-width: var(--hit);
+}
+@media (max-width: 385px) {
+  .battle .paper {
+    padding-inline: 10px;
+  }
+  .battle-band {
+    padding: 9px;
+  }
+  .battle .battle-sides {
+    gap: 4px;
+  }
+  .battle .battle-phases button {
+    font-size: 12px;
+  }
+}
+.battle-participant {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 7px;
+}
+.battle .battle-participant .battle-model {
+  border: 0;
+  padding-bottom: 5px;
+}
+.activation,
+.replies {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+}
+.activation {
+  font-size: 12px;
+}
+.activation span {
+  flex-basis: 100%;
+}
+.activation strong {
+  color: #78311e;
+  margin-right: auto;
+}
+.battle .activation button,
+.battle .replies button {
+  padding: 3px 7px;
+  min-height: 28px;
+}
+.battle.mobile .activation button,
+.battle.mobile .replies button {
+  min-height: 44px;
+}
+.inbox {
+  border: 1px solid var(--line);
+  background: #fffaf0;
+  border-radius: 6px;
+  padding: 8px 10px;
+  margin-bottom: 12px;
+}
+.battle .inbox h3 {
+  font-size: 17px;
+}
+.inbox .battle-line {
+  flex-wrap: wrap;
+}
+.inbox .battle-line button {
+  padding: 3px 7px;
+}
+.inbox .response-count {
+  display: block;
+  background: var(--accent);
+  color: white;
+  margin: 6px 0;
+  padding: 5px 9px;
+  border-radius: 4px;
+}
+.inbox .request,
+.inbox .compose,
+.battle-log article {
+  padding: 9px 0;
+  border-top: 1px solid var(--line);
+  margin-top: 7px;
+}
+.battle .inbox .compose > label {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  min-height: var(--hit);
+}
+.inbox .compose small {
+  font-size: 10px;
+}
+.inbox .compose p,
+.request > div,
+.battle-log article div {
+  font-size: 12px;
+  color: var(--dim);
+}
+.inbox textarea {
+  display: block;
+  width: 100%;
+  margin-bottom: 6px;
+  resize: vertical;
+}
+.inbox .request > strong {
+  color: var(--accent);
+}
+.inbox .request > p,
+.inbox .battle-log p {
+  white-space: pre-wrap;
+  margin: 6px 0;
+}
+.inbox .request > button,
+.inbox .replies {
+  margin-top: 7px;
+}
+.battle .inbox .battle-log {
+  margin: 6px 0 0;
+}
+.inbox .battle-log summary {
+  color: #405949;
+}
+.inbox summary svg {
+  vertical-align: middle;
+}
+.battle .tool,
+.battle .overview,
+.battle .quick {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 5px 9px;
+  margin: 6px 0;
+  background: #fffaf0;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.battle .tool summary,
+.battle .overview summary,
+.battle .quick summary {
+  cursor: pointer;
+  line-height: 1.45;
+  font-weight: 600;
+  padding-block: 6px;
+  color: #374e41;
+}
+.battle .overview p,
+.dice p,
+.battle .quick p {
+  margin: 5px 0;
+}
+.battle .overview .cue {
+  border-left: 3px solid #aa7646;
+  padding-left: 8px;
+  color: #6b422d;
+}
+.battle .payment,
+.battle .spread,
+.dice .faces {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin: 5px 0;
+}
+.payment span {
+  margin-right: auto;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--color);
+}
+.payment b {
+  text-align: center;
+  min-width: 24px;
+}
+.battle .payment button {
+  min-width: 34px;
+}
+.battle .quick label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.battle .quick label select {
+  width: auto;
+  flex: 1;
+  min-width: 0;
+}
+.battle .payment svg,
+.battle .dice svg {
+  vertical-align: middle;
+  width: 16px;
+  height: 16px;
+}
+.battle .spread {
+  color: #8e3824;
+  font-weight: 600;
+  justify-content: space-between;
+}
+.dice .result {
+  border-top: 1px solid var(--line);
+  padding: 8px 0 3px;
+  margin-top: 8px;
+}
+.dice .past {
+  max-height: 260px;
+  overflow: auto;
+}
+.dice input {
+  display: block;
+  width: 100%;
+  margin-top: 4px;
+}
+.dice .faces b,
+.dice .faces del {
+  font-size: 18px;
+  border-radius: 4px;
+  background: #314939;
+  color: white;
+  min-width: 30px;
+  text-align: center;
+  padding: 3px;
+}
+.dice .faces del {
+  color: #776e60;
+  background: #ede8dc;
+}
+.dice .faces strong {
+  font: 600 24px "Barlow Condensed";
+  color: #763625;
+}

@@ -1,0 +1,225 @@
+.terrain {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+.terrain h2 {
+  font: 600 28px/1.1 "Barlow Condensed";
+  margin: 10px 0;
+}
+.terrain h3 {
+  margin: 18px 0 8px;
+}
+.terrain .tr-help,
+.terrain .tr-notes {
+  margin: 10px 0;
+  color: var(--dim);
+  font-size: 13px;
+  line-height: 1.55;
+  white-space: pre-line;
+}
+.terrain .tr-bar,
+.tr-actions,
+.tr-tools,
+.tr-size,
+.tr-line,
+.tr-tags,
+.terrain .tr-check,
+.tr-number span,
+.tr-row {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.terrain .tr-bar {
+  margin: 8px 0 14px;
+}
+.tr-bar button {
+  flex: 1;
+}
+.tr-bar button[aria-pressed="true"],
+.tr-tags button[aria-pressed="true"] {
+  background: #354a3c;
+  color: #fff9e8;
+  border-color: #354a3c;
+}
+.tr-tools,
+.tr-tags,
+.tr-actions {
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+.tr-tools .file {
+  display: flex;
+}
+.tr-box,
+.terrain .tr-row {
+  padding: 13px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fffaf0;
+  margin: 10px 0;
+}
+.tr-row {
+  width: 100%;
+  text-align: left;
+}
+.tr-row span {
+  flex: 1;
+  min-width: 0;
+}
+.terrain small {
+  margin-top: 4px;
+  display: block;
+}
+.tr-box summary {
+  font-weight: 600;
+  cursor: pointer;
+}
+.tr-box summary small {
+  font-weight: 400;
+  margin-left: 16px;
+}
+.tr-size,
+.tr-point strong {
+  font: 600 21px "Barlow Condensed";
+  color: var(--accent);
+}
+.tr-tags span {
+  border-radius: 4px;
+  background: #ebe6d3;
+  font-size: 12px;
+  padding: 4px 8px;
+}
+.tr-grid,
+.tr-range,
+.tr-point {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 12px 0;
+  align-items: end;
+}
+.tr-range {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.terrain label:not(.file, .tr-check) {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  font-size: 13px;
+  color: var(--dim);
+}
+.terrain input:not([type="checkbox"], [type="file"]),
+.terrain select {
+  width: 100%;
+  min-width: 0;
+  color: var(--ink);
+  font-size: 15px;
+}
+.tr-line select {
+  max-width: 50px;
+  padding: 4px;
+  text-align: center;
+  background: #80412e;
+  color: white !important;
+}
+.tr-line input {
+  flex: 1;
+}
+.tr-point {
+  grid-template-columns: 26px minmax(0, 1fr) auto;
+  align-items: center;
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+}
+.tr-point b {
+  border-radius: 5px;
+  background: #80412e;
+  color: white;
+  text-align: center;
+  line-height: 26px;
+}
+.tr-point svg {
+  vertical-align: middle;
+  margin-left: 4px;
+}
+.terrain .tr-point .tr-number {
+  font-size: 0 !important;
+  gap: 0;
+}
+.tr-point input {
+  max-width: 75px;
+  text-align: center;
+  appearance: textfield;
+  padding: 4px;
+}
+.tr-point input::-webkit-inner-spin-button {
+  appearance: none;
+}
+.tr-point button {
+  padding: 4px 8px;
+}
+.tr-point button svg {
+  margin: 0;
+}
+.tr-actions {
+  background: var(--paper);
+  padding: 10px 0;
+  justify-content: space-between;
+  border-top: 1px solid var(--line);
+}
+.terrain [role="status"] {
+  background: #e2ebdb;
+  padding: 8px;
+}
+.terrain details > summary {
+  cursor: pointer;
+}
+.terrain details {
+  margin: 12px 0;
+}
+.terrain input {
+  scroll-margin-block: 55px;
+}
+.terrain button {
+  scroll-margin-block: 55px;
+}
+@media (max-width: 390px) {
+  .tr-grid {
+    grid-template-columns: 1fr;
+  }
+  .tr-point:has(input) {
+    grid-template-columns: 26px 1fr;
+  }
+  .tr-point .tr-number {
+    grid-column: 2;
+  }
+  .tr-range {
+    gap: 4px;
+  }
+  .tr-range input {
+    padding: 4px;
+  }
+  .tr-box {
+    padding: 10px;
+  }
+}
+.tr-height {
+  display: block;
+  color: var(--dim);
+  font-size: 12px;
+}
+.battle-tabs {
+  display: flex;
+  gap: 6px;
+  margin: 10px var(--pad) 0;
+}
+.battle-tabs button {
+  flex: 1;
+}
+.battle-tabs button[aria-pressed="true"] {
+  background: var(--dark);
+  color: var(--paper);
+}
